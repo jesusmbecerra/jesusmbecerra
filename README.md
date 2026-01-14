@@ -1,33 +1,56 @@
-## :wave: Saludos, mi nombre es Jesús Becerra
-### Profesional de la _electrónica_ y amante del _software_ :computer:
----
+👨‍💻 Jesús Becerra | Electronics Engineer Transitioning to Software Engineering
 
-:construction_worker: Soy Ingeneniero en Electrónica desde el año 1997
+Electronics Engineer with 25+ years experience | Entrepreneur | Aspiring Software Engineer
+🚀 Professional Profile
 
-Desde mis inicios he laborado en el área de diseño y ensamblaje de _Pantallas Led_. Por el año de 2010 creé la empresa venezolana _Industrias Bectronix C.A._ dedicada a la fabricación de estos displays y todo lo relacionado con el área de matalmecánica para fabricación de estructuras para estos sistemas.
+Multidisciplinary professional bridging decades of hardware and electronics expertise with a strategic transition into software development. Founder and Director of Industrias Bectronix C.A., a Venezuelan company specializing in LED display systems design, manufacturing, and metal-mechanical solutions.
 
-En mi época de estudios tuve la oportunidad de tener acercamientos con el software apenas en la programación de microcontroladores en lenguaje ensamblador. Con el advenimiento de toda esta corriente de adelantos en el mundo del software me he inclinado por adentrarme en este fascinante mundo y dedicaré este perfil a dejar plasmada toda la ruta de aprendizaje para ir de cero a _Ingeniero de Software_.
+My career represents the convergence of traditional engineering and modern technology — from programming microcontrollers in assembly language to developing web applications and scalable systems. This dual perspective provides unique insight into how software interacts with hardware to create comprehensive solutions.
+🎯 Transition Mission
 
----
-### Aquí dejo un primer cronograma par el abordaje de este nuevo reto
+    "Electronics taught me how to build; software is teaching me how to scale."
 
-<div style="text-align: center;">
+Currently executing a methodical transition into software engineering, documenting the entire learning process in real-time. This profile serves as:
 
-```mermaid
-gantt
-    dateFormat YYYY-MM-DD
-    excludes weekends
-    title Primera Fase
-    section Herramientas Básicas
-        Teoría e Instalación de Linux : active, LB, 2025-12-1,3d
-        Estudio de Markdown : active, MD, 2025-12-1,2d
-        Perfil GitHub : active, PGH, after MD,2d
-        Git elemental : active, GE, after PGH,2d
-    section Desarrollo
-        Programación Linux : crit, PL, after PE,4d
-        Primeros Repositorios : PR, after PE,5d        
+    📚 Public logbook of my learning journey (from ZERO to Software Engineer)
 
-```
-</div>
+    🔧 Technical portfolio featuring projects integrating electronics and software
+
+    🌉 Case study on professional transition in the digital era
+
+🔗 Connect With Me
+
+https://img.shields.io/badge/LinkedIn-Profile-blue?logo=linkedin •
+https://img.shields.io/badge/GitHub-Repositories-black?logo=github •
+https://img.shields.io/badge/Portfolio-Website-green •
+https://img.shields.io/badge/Email-Contact-red?logo=gmail
 
 
+📈 What I Bring:
+
+    System-level perspective connecting hardware and software
+
+    Entrepreneurial mindset focused on scalable solutions
+
+    Documented methodology for effective career transitions
+
+    Tangible projects demonstrating real technical progression
+
+🛠️ Current Learning Stack:
+📂 Featured Projects:
+Project	Tech Stack	Description
+OptiRate Currency Optimizer	HTML, CSS, JavaScript	Web-based currency conversion tool with real-time optimization
+Version Control Journey	Git, GitHub, Markdown	Public documentation of my software learning path
+Bectronix Legacy Integration	Python, Embedded Systems	Hardware-software bridge projects
+
+📊 Transition Timeline:
+
+
+
+2026 Q4: Software Fundamentals │ 2026 Q1: Web Development Basics
+2027 Q2: Backend Development  │ 2026 Q3: Database Systems
+2027 Q4: Software Architecture│ 2027: Full-Stack Proficiency
+
+"I'm not changing careers; I'm expanding my engineering capabilities."
+
+Explore my repositories to witness technical evolution in real-time. Contributions and mentorship opportunities welcome.
